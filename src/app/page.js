@@ -160,13 +160,13 @@ export default function Home() {
         FI-40014
         <br />
         Finland
-        {/* <br />
+        <br />
         <Link
-          href='https://research-portal.st-andrews.ac.uk/en/persons/ana-emilia-de-orellana'
+          href='https://www.jyu.fi/en/people/ana-de-orellana'
           target='_blank'
           className='linkDecor'>
-          St Andrews profile
-        </Link> */}
+          JYU profile
+        </Link>
       </address>
       {/* <Footer /> */}
     </main>
